@@ -1,0 +1,10 @@
+matracar Subdialeto JSON: arquivo .bjson vira JSON válido
+{
+  "cliente": "Eduardo",
+  "pago": com_certeza,
+  "cupom": vazio,
+  "itens": [
+    { "nome": "Acarajé", "qtd": 2, "pimenta": aonde },
+    { "nome": "Abará", "qtd": 1, "pimenta": com_certeza }
+  ]
+}

@@ -1,0 +1,60 @@
+matracar Programa 1 - Buzu da Barra: funções, laços, condicionais e recursão
+cole;
+
+mealheiro PASSAGEM = 5.6;
+
+bora custoViagem(passageiros, estudante) {
+  frasco total = PASSAGEM * passageiros;
+  possa_ser (estudante) {
+    total = total / 2;
+  }
+  de_ca total;
+}
+
+bora fatorial(n) {
+  possa_ser (n <= 1) {
+    de_ca 1;
+  }
+  de_ca n * fatorial(n - 1);
+}
+
+bora ehPrimo(n) {
+  possa_ser (n < 2) {
+    de_ca aonde;
+  }
+  frasco d = 2;
+  corropio (d * d <= n) {
+    possa_ser (n % d === 0) {
+      de_ca aonde;
+    }
+    d++;
+  }
+  de_ca com_certeza;
+}
+
+trocar_ideias("Colé, meu rei! Bem-vindo ao buzu da Barra") num_sabe
+
+frasco inteira = custoViagem(3, aonde);
+frasco meia = custoViagem(3, com_certeza);
+trocar_ideias(`3 passageiros pagando inteira: R$ ${inteira.toFixed(2)}`);
+trocar_ideias(`3 estudantes pagando meia: R$ ${meia.toFixed(2)}`);
+
+paletada (frasco i = 1; i <= 5; i++) {
+  trocar_ideias(`${i}! = ${fatorial(i)}`);
+}
+
+frasco primos = [];
+paletada (frasco n = 1; n <= 30; n++) {
+  possa_ser (n % 2 === 0 && n !== 2) {
+    passar_batido;
+  }
+  possa_ser (ehPrimo(n)) {
+    primos.picar(n);
+  } eu_mesmo_nao possa_ser (n > 25) {
+    empatar;
+  }
+}
+trocar_ideias("Primos encontrados:", primos.join(", "));
+trocar_ideias("Quantidade de primos:", primos.tope);
+
+morreu_ai;

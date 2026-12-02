@@ -1,0 +1,59 @@
+matracar Programa 3 - Fila do Pelourinho: exceções, faça-enquanto, closures e módulos do Node
+cole;
+
+mealheiro caminho = pongar("path");
+trocar_ideias("Arquivo:", caminho.basename("/home/baiano/acaraje.txt"));
+
+bora criarFila(nome) {
+  frasco pessoas = [];
+  de_ca {
+    nome,
+    entrar: bora (quem) {
+      pessoas.picar(quem);
+      de_ca pessoas.tope;
+    },
+    atender: bora () {
+      possa_ser (pessoas.tope === 0) {
+        ave_maria criatura Error("Aff! A fila de " + nome + " está vazia");
+      }
+      de_ca pessoas.shift();
+    },
+    tamanho: () => pessoas.tope
+  };
+}
+
+mealheiro fila = criarFila("acarajé");
+fila.entrar("Mainha");
+fila.entrar("Painho");
+trocar_ideias(`Na fila de ${fila.nome}: ${fila.tamanho()} pessoas`);
+
+frasco rodada = 0;
+perainda {
+  rodada++;
+  se_armar {
+    trocar_ideias(`Rodada ${rodada}: atendendo ${fila.atender()}`);
+  } se_lenhar (erro) {
+    trocar_ideias(`Rodada ${rodada}: ${erro.message}`);
+  } quando_acaba {
+    trocar_ideias(`  fim da rodada ${rodada}`);
+  }
+} corropio (rodada < 3) num_sabe
+
+mealheiro vendidos = criatura Set(["acarajé", "abará", "acarajé"]);
+trocar_ideias("Itens diferentes vendidos:", vendidos.size);
+
+bora dividir(a, b) {
+  possa_ser (b === 0) {
+    ave_maria criatura Error("Ôxe! Não dá pra dividir por zero");
+  }
+  de_ca a / b;
+}
+
+se_armar {
+  trocar_ideias("10 / 4 =", dividir(10, 4));
+  trocar_ideias("10 / 0 =", dividir(10, 0));
+} se_lenhar (erro) {
+  trocar_ideias("Deu ruim:", erro.message);
+}
+
+morreu_ai;

@@ -1,0 +1,40 @@
+matracar Programa 2 - Cardápio do Acarajé: subdialeto JSON, listas e funções de alta ordem
+cole;
+
+mealheiro cardapio = moco {
+  "baiana": "Dona Dalva",
+  "ponto": "Rio Vermelho",
+  "aberto": com_certeza,
+  "desconto": vazio,
+  "itens": [
+    { "nome": "Acarajé", "preco": 8.5, "pimenta": com_certeza },
+    { "nome": "Abará", "preco": 7, "pimenta": aonde },
+    { "nome": "Bolinho de estudante", "preco": 3.5, "pimenta": aonde }
+  ]
+};
+
+mealheiro texto = enrolar(cardapio);
+trocar_ideias(texto);
+
+matracar descascando o JSON de volta para um objeto
+mealheiro copia = despelar(texto);
+trocar_ideias(`Ponto da ${copia.baiana}: ${copia.ponto}`);
+
+frasco total = 0;
+paletada (mealheiro item de_fulano copia.itens) {
+  total += item.preco;
+  possa_ser (item.pimenta) {
+    trocar_ideias(`${item.nome} vem com pimenta`);
+  } eu_mesmo_nao {
+    trocar_ideias(`${item.nome} sem pimenta`);
+  }
+}
+trocar_ideias("Total do pedido completo: R$", total.toFixed(2));
+
+mealheiro semPimenta = copia.itens.filter(i => !i.pimenta).map(i => i.nome);
+trocar_ideias("Sem pimenta:", semPimenta.join(" e "));
+
+mealheiro maisBarato = copia.itens.reduce((menor, i) => i.preco < menor.preco ? i : menor, copia.itens[0]);
+trocar_ideias(`Mais barato: ${maisBarato.nome} (R$ ${maisBarato.preco})`);
+
+morreu_ai;

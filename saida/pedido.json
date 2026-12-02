@@ -1,0 +1,17 @@
+{
+  "cliente": "Eduardo",
+  "pago": true,
+  "cupom": null,
+  "itens": [
+    {
+      "nome": "Acarajé",
+      "qtd": 2,
+      "pimenta": false
+    },
+    {
+      "nome": "Abará",
+      "qtd": 1,
+      "pimenta": true
+    }
+  ]
+}

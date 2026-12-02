@@ -1,0 +1,13 @@
+{
+  "name": "baianol-sharp",
+  "version": "1.0.0",
+  "description": "Transpilador baianol# -> JavaScript (A3 de Teoria da Computação e Compiladores)",
+  "bin": { "baianol": "src/cli.js" },
+  "scripts": {
+    "test": "node --test test/transpilador.test.js",
+    "exemplos": "node scripts/gerar-saidas.js",
+    "lexemas": "node scripts/listar-lexemas.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
